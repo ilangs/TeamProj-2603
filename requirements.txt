@@ -1,0 +1,47 @@
+# Web Framework & UI
+streamlit==1.32.0
+fastapi==0.110.0
+uvicorn==0.27.1
+streamlit-lottie==0.0.5
+streamlit-drawable-canvas==0.9.3  
+     
+
+# AI & LLM Orchestration
+langchain==0.1.12
+langchain-openai==0.0.8
+langgraph==0.0.26
+langsmith==0.1.31
+
+# Database & RAG
+chromadb
+pypdf==4.1.0
+tiktoken==0.6.0
+
+# Audio & Utils
+gTTS==2.5.1
+python-dotenv==1.0.1                   
+pydantic==2.6.3
+
+openai-whisper @ https://github.com/openai/whisper/archive/refs/heads/main.zip#sha256=028271fff5d90da72111b58aa3b1bc3092ff66241fa76ee11f5ea96f63e3a632
+
+
+
+# project-root/
+# ├── .env                        # 환경설정 파일-> OpenAI,Tavily,LangSmith
+# ├── app/
+# │   ├── main.py                 # FastAPI 진입점
+# │   ├── frontend.py             # Streamlit UI
+# │   ├── schema.py               # 공통 데이터 모델
+# │   ├── chains/                 
+# │       └── nodes.py            # 단계별 Node 로직 정의 
+# │       └── graph.py            # 학습 흐름 제어 워크플로우
+# │   ├── database/               
+# │   │   └── session_manager.py  # StudyState 객체를 JSON 변환 저장, 필요시 객체 복원
+# │   │   └── vector_store.py     # data/ 의 PDF를 읽어 ChromaDB에 임베딩 저장, 검색 기능
+# │   └── utils/                  
+# │       └── analytics.py        # 토큰 계산기
+# ├── data/                       # 교과서 PDF 파일
+# ├── assets/                     # 이미지, Lottie(JSON), CSS
+# ├── tests/                      # 단위 테스트
+# ├── requirements.txt            # 라이브러리 설치
+# └── README.md
