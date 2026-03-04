@@ -1,47 +1,81 @@
-# Web Framework & UI
-streamlit==1.32.0
-fastapi==0.110.0
-uvicorn==0.27.1
-streamlit-lottie==0.0.5
-streamlit-drawable-canvas==0.9.3  
-     
-
-# AI & LLM Orchestration
-langchain==0.1.12
-langchain-openai==0.0.8
-langgraph==0.0.26
-langsmith==0.1.31
-
-# Database & RAG
-chromadb
-pypdf==4.1.0
-tiktoken==0.6.0
-
-# Audio & Utils
-gTTS==2.5.1
-python-dotenv==1.0.1                   
-pydantic==2.6.3
+altair==6.0.0
+annotated-types==0.7.0
+anyio==4.12.1
+attrs==25.4.0
+blinker==1.9.0
+cachetools==7.0.2
+certifi==2026.2.25
+cffi==2.0.0
+charset-normalizer==3.4.4
+click==8.3.1
+colorama==0.4.6
+cryptography==46.0.5
+distro==1.9.0
+gitdb==4.0.12
+GitPython==3.1.46
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.11
+Jinja2==3.1.6
+jiter==0.13.0
+jsonpatch==1.33
+jsonpointer==3.0.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+langchain-core==1.2.17
+langchain-openai==1.1.10
+langgraph==1.0.10
+langgraph-checkpoint==4.0.1
+langgraph-prebuilt==1.0.8
+langgraph-sdk==0.3.9
+langsmith==0.7.10
+MarkupSafe==3.0.3
+narwhals==2.17.0
+numpy==2.4.2
+openai==2.24.0
+orjson==3.11.7
+ormsgpack==1.12.2
+packaging==26.0
+pandas==2.3.3
+pdf2image==1.17.0
+pdfminer.six==20251230
+pdfplumber==0.11.9
+pillow==12.1.1
+protobuf==6.33.5
+pyarrow==23.0.1
+pycparser==3.0
+pydantic==2.12.5
+pydantic_core==2.41.5
+pydeck==0.9.1
+PyMuPDF==1.27.1
+pypdfium2==5.5.0
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.2
+pytz==2026.1.post1
+PyYAML==6.0.3
+referencing==0.37.0
+regex==2026.2.28
+requests==2.32.5
+requests-toolbelt==1.0.0
+rpds-py==0.30.0
+six==1.17.0
+smmap==5.0.2
+sniffio==1.3.1
+streamlit==1.55.0
+tenacity==9.1.4
+tiktoken==0.12.0
+toml==0.10.2
+tornado==6.5.4
+tqdm==4.67.3
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+tzdata==2025.3
+urllib3==2.6.3
+uuid_utils==0.14.1
+watchdog==6.0.0
+xxhash==3.6.0
+zstandard==0.25.0
 
 openai-whisper @ https://github.com/openai/whisper/archive/refs/heads/main.zip#sha256=028271fff5d90da72111b58aa3b1bc3092ff66241fa76ee11f5ea96f63e3a632
 
-
-
-# project-root/
-# ├── .env                        # 환경설정 파일-> OpenAI,Tavily,LangSmith
-# ├── app/
-# │   ├── main.py                 # FastAPI 진입점
-# │   ├── frontend.py             # Streamlit UI
-# │   ├── schema.py               # 공통 데이터 모델
-# │   ├── chains/                 
-# │       └── nodes.py            # 단계별 Node 로직 정의 
-# │       └── graph.py            # 학습 흐름 제어 워크플로우
-# │   ├── database/               
-# │   │   └── session_manager.py  # StudyState 객체를 JSON 변환 저장, 필요시 객체 복원
-# │   │   └── vector_store.py     # data/ 의 PDF를 읽어 ChromaDB에 임베딩 저장, 검색 기능
-# │   └── utils/                  
-# │       └── analytics.py        # 토큰 계산기
-# ├── data/                       # 교과서 PDF 파일
-# ├── assets/                     # 이미지, Lottie(JSON), CSS
-# ├── tests/                      # 단위 테스트
-# ├── requirements.txt            # 라이브러리 설치
-# └── README.md
